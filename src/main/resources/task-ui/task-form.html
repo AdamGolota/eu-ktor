@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adding a new task</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; }
+        form div { margin: .5rem 0; }
+        label { display: inline-block; width: 120px; }
+    </style>
+    </head>
+<body>
+<h1>Adding a new task</h1>
+<form method="post" action="/tasks">
+    <div>
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="name" size="10">
+    </div>
+    <div>
+        <label for="description">Description: </label>
+        <input type="text" id="description" name="description" size="20">
+    </div>
+    <div>
+        <label for="priority">Priority: </label>
+        <select id="priority" name="priority">
+            <option name="Low">Low</option>
+            <option name="Medium">Medium</option>
+            <option name="High">High</option>
+            <option name="Vital">Vital</option>
+        </select>
+    </div>
+    <input type="submit">
+    </form>
+</body>
+</html>
